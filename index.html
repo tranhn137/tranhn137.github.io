@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tran Huynh | Ph.D. Student @ Virginia Tech</title>
+    <style>
+        :root {
+            --accent-pink: #d63384;
+            --soft-pink: #fdf2f4;
+            --text-dark: #2d3436;
+            --text-light: #636e72;
+        }
+        body { font-family: 'Inter', -apple-system, sans-serif; line-height: 1.6; color: var(--text-dark); max-width: 900px; margin: 0 auto; padding: 3rem 2rem; background-color: #fff; }
+        
+        /* Header & Headshot */
+        header { display: flex; align-items: center; gap: 2rem; margin-bottom: 3rem; flex-wrap: wrap; }
+        .headshot { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 4px solid var(--soft-pink); }
+        .header-text h1 { margin: 0; font-size: 2.5rem; color: var(--text-dark); }
+        .sub-header { font-size: 1.1rem; color: var(--text-light); margin: 0.5rem 0; }
+        
+        .links { margin-top: 1rem; }
+        .links a { margin-right: 15px; text-decoration: none; color: var(--accent-pink); font-weight: 600; font-size: 0.9rem; border-bottom: 1px solid transparent; transition: 0.3s; }
+        .links a:hover { border-bottom: 1px solid var(--accent-pink); }
+
+        section { margin-bottom: 3.5rem; }
+        h2 { font-size: 1.5rem; text-transform: uppercase; letter-spacing: 1px; border-bottom: 2px solid var(--soft-pink); padding-bottom: 0.5rem; margin-bottom: 1.5rem; }
+
+        /* News & Experience */
+        .news-item { margin-bottom: 0.8rem; display: flex; gap: 1rem; }
+        .date { font-weight: bold; color: var(--accent-pink); min-width: 90px; }
+
+        /* Publications */
+        .pub-item { margin-bottom: 1.8rem; padding: 1rem; border-radius: 8px; transition: 0.2s; }
+        .pub-item:hover { background-color: var(--soft-pink); }
+        .pub-title { font-weight: 700; display: block; font-size: 1.1rem; margin-bottom: 0.3rem; }
+        .pub-author { color: var(--text-light); font-size: 0.95rem; }
+        .pub-author strong { color: var(--text-dark); }
+        .pub-venue { font-style: italic; color: var(--accent-pink); font-size: 0.95rem; display: block; margin-top: 0.2rem; }
+
+        @media (max-width: 600px) {
+            header { text-align: center; justify-content: center; }
+            .news-item { flex-direction: column; gap: 0.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="headshot.jpg" alt="Tran Huynh" class="headshot">
+        <div class="header-text">
+            <h1>Tran Huynh</h1>
+            <p class="sub-header">Ph.D. Student in Computer Engineering <br> Virginia Tech</p>
+            <div class="links">
+                <a href="mailto:tranhn@vt.edu">Email</a>
+                <a href="https://tranhn137.github.io">GitHub</a>
+                <a href="https://scholar.google.com/citations?user=Tje4PQMAAAAJ&hl=en">Google Scholar</a>
+                <a href="Tran_Huynh_CV.pdf">CV (PDF)</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>About</h2>
+        <p>
+            I am a Ph.D. student at <strong>Virginia Tech</strong>, advised by Prof. Ruoxi Jia. My research focuses on 
+            <strong>Machine Learning Security</strong> and <strong>AI Safety</strong>, specifically addressing 
+            challenges like backdoor attacks and defenses, jailbreak robustness, and personalized safety alignment.
+        </p>
+    </section>
+
+    <section id="news">
+        <h2>Recent News</h2>
+        <div class="news-item">
+            <span class="date">Nov 2024</span>
+            <span>Selected Participant for the <strong>Amazon Nova AI Challenge</strong></span>
+        </div>
+        <div class="news-item">
+            <span class="date">Aug 2024</span>
+            <span>Started my Ph.D. journey at Virginia Tech.</span>
+        </div>
+
+
+    <section id="publications">
+        <h2>Selected Publications (In Proceedings)</h2>
+        
+        <div class="pub-item">
+            <span class="pub-title">BEEAR: Embedding-based Adversarial Removal of Safety Backdoors in Instruction-tuned Language Models</span>
+            <span class="pub-author">Yi Zeng, Weiyu Sun, <strong>Tran Huynh</strong>, Dawn Song, Bo Li, Ruoxi Jia</span>
+            <span class="pub-venue">Empirical Methods in Natural Language Processing (EMNLP), 2024 </span>
+            <div class="pub-links">
+            <a href="https://aclanthology.org/2024.emnlp-main.732/" target="_blank">PDF</a>
+            </div>
+        </div>
+
+        <div class="pub-item">
+            <span class="pub-title">Data Poisoning Quantization Backdoor Attack</span>
+            <span class="pub-author"><strong>Tran Huynh</strong>, Anh Tran, Khoa Doan, Tung Pham</span>
+            <span class="pub-venue">European Conference on Computer Vision (ECCV), 2024 </span>
+            <div class="pub-links">
+            <a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/11142.pdf" target="_blank">PDF</a>
+            </div>
+        </div>
+
+        <div class="pub-item">
+            <span class="pub-title">COMBAT: Alternated Training for Effective Clean-Label Backdoor Attacks</span>
+            <span class="pub-author"><strong>Tran Huynh</strong>, Dang Nguyen, Tung Pham, Anh Tran</span>
+            <span class="pub-venue">Association for the Advancement of Artificial Intelligence (AAAI), 2024 </span>
+            <div class="pub-links">
+            <a href="https://ojs.aaai.org/index.php/AAAI/article/view/28019" target="_blank">PDF</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="news-item">
+            <span class="date">2024 - 2029</span>
+            <span><strong>Ph.D. in Computer Engineering</strong>, Virginia Tech </span>
+        </div>
+        <div class="news-item">
+            <span class="date">2018 - 2022</span>
+            <span><strong>B.S. in Computer Science</strong>, University of Information Technology (UIT) </span>
+        </div>
+    </section>
+
+</body>
+</html>
